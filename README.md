@@ -2,6 +2,10 @@
 
 Landing page responsiva desenvolvida durante meus estudos de HTML e CSS na Alura.
 
+## Demonstração
+
+[Acessar projeto](https://foletodev-sys.github.io/tecboard/)
+
 ## Tecnologias utilizadas
 
 - HTML5
@@ -28,6 +32,6 @@ Landing page responsiva desenvolvida durante meus estudos de HTML e CSS na Alura
 
 ## Sobre o projeto
 
-Projeto educacional desenvolvido durante o curso de HTML e CSS da Alura, com adaptações próprias e auxílio de IA somente nos ajustes de responsividade.
+Projeto educacional desenvolvido durante o curso de HTML e CSS da Alura, com adaptações próprias e auxílio pontual de IA nos ajustes de responsividade para tablets e celulares.
 
 O botão de demonstração é ilustrativo.
